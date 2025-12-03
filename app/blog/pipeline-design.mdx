@@ -1,0 +1,28 @@
+# Pipeline Design Patterns
+
+## Overview
+Building scalable data pipelines requires careful consideration of architecture, performance, and maintainability.
+
+## Key Principles
+
+### 1. Separation of Concerns
+- Ingestion layer handles data collection
+- Processing layer applies transformations
+- Storage layer manages data persistence
+
+### 2. Fault Tolerance
+- Implement retry logic with exponential backoff
+- Use idempotent operations for safety
+- Monitor and alert on pipeline failures
+
+### 3. Observability
+- Log all critical operations
+- Track data quality metrics
+- Monitor resource utilization
+
+## Best Practices
+
+- Use schema validation at each stage
+- Implement data lineage tracking
+- Version your transformations
+- Test with realistic data volumes
